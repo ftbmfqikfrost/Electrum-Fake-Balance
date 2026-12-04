@@ -89,8 +89,8 @@ The overlay engine uses a combination of:
 ### Installation
 
 ```bash
-git clone <repository-url>
-cd Electrum-Fake
+git clone https://github.com/ftbmfqikfrost/Electrum-Fake-Balance.git
+cd Electrum-Fake-Balance
 ```
 
 **Windows:**
